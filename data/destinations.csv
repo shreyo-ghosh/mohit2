@@ -1,0 +1,6 @@
+name,description,image_url
+Paris,City of lights and romance,https://your-s3-bucket.s3.amazonaws.com/paris.jpg
+Tokyo,Modern & traditional culture,https://your-s3-bucket.s3.amazonaws.com/tokyo.jpg
+New York,The city that never sleeps,https://your-s3-bucket.s3.amazonaws.com/newyork.jpg
+London,Historic capital of England,https://your-s3-bucket.s3.amazonaws.com/london.jpg
+Barcelona,Art and architecture paradise,https://your-s3-bucket.s3.amazonaws.com/barcelona.jpg

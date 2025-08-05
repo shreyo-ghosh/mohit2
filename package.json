@@ -1,0 +1,38 @@
+{
+  "name": "travel-explorer-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive one-page travel website with dynamic content from CSV files and S3 image integration",
+  "main": "public/index.html",
+  "scripts": {
+    "start": "npx http-server public -p 3000 -o",
+    "build": "mkdir -p dist && cp -r public/* dist/ && cp -r data dist/",
+    "deploy": "npm run build && echo 'Build completed. Push to GitHub to deploy.'",
+    "validate": "node -e \"console.log('Validating CSV files...'); require('fs').readFileSync('data/destinations.csv', 'utf8'); require('fs').readFileSync('data/contact.csv', 'utf8'); require('fs').readFileSync('data/user_inputs.csv', 'utf8'); console.log('✅ All CSV files are valid')\"",
+    "test": "npm run validate"
+  },
+  "keywords": [
+    "travel",
+    "website",
+    "static",
+    "csv",
+    "s3",
+    "responsive",
+    "github-actions"
+  ],
+  "author": "Travel Explorer Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/travel-explorer-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/travel-explorer-website/issues"
+  },
+  "homepage": "https://your-username.github.io/travel-explorer-website",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+} 

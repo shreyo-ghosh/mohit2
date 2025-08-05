@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Destinations - Explore the World</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="nav-container">
+        <h1 class="logo">🌍 Travel Explorer</h1>
+        <ul class="nav-links">
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Discover Amazing Destinations</h2>
+        <p>Explore the world's most beautiful places with our curated travel guide</p>
+      </div>
+    </section>
+
+    <section id="destinations" class="destinations">
+      <div class="container">
+        <h2>Featured Destinations</h2>
+        <div id="dest-list" class="dest-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact Information</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <ul id="contact-list"></ul>
+          </div>
+          <div class="contact-form">
+            <h3>Get in Touch</h3>
+            <form id="contact-form">
+              <input type="text" placeholder="Your Name" required>
+              <input type="email" placeholder="Your Email" required>
+              <textarea placeholder="Your Message" rows="4" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2>Traveler Testimonials</h2>
+        <div class="testimonials-content">
+          <ul id="user-list" class="testimonials-list"></ul>
+          <div class="add-testimonial">
+            <h3>Share Your Experience</h3>
+            <form id="testimonial-form">
+              <input type="text" id="name" placeholder="Your Name" required>
+              <textarea id="message" placeholder="Your Experience" rows="3" required></textarea>
+              <button type="submit">Add Testimonial</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Travel Explorer. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
